@@ -1,4 +1,4 @@
-# Mohammed Al Amri | Portfolio
+# Portfolio website
 
 [View the live portfolio](https://zmoman.github.io/Portfolio/) for projects in full-stack development, AI/ML, and data.
 
